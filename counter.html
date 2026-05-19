@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+     
+    <h1 id="count"> 0</h1>
+
+    <button id="increase">+</button>
+    <button id="decrease">-</button>
+    <button id="reset">cc</button>
+
+
+
+    <script>
+        const countnumber = document.getElementById("count");
+        const increasebtn = document.getElementById("increase");
+        const decreasebtn = document.getElementById("decrease");
+        const resetbtn = document.getElementById("reset");
+        
+        let number = 0;
+
+        increasebtn.addEventListener ("click", function(){
+            
+            number++;
+
+            count.innerText = number ; 
+
+
+
+        });
+
+        decreasebtn.addEventListener ("click", function(){
+           
+            number--;
+
+            count.innerText = number ;
+        });
+
+        resetbtn.addEventListener("click", function(){
+
+
+            number = 0; 
+            count.innerText = number ;
+
+            
+
+        });
+
+
+    </script>
+
+
+</body>
+</html>

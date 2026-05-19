@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+     <h1>Minutes to Hour Converter</h1>
+
+     <a><input type="number" id="minutes" placeholder="enter in minutes"></a>
+
+     <h2 id="result"> </h2>
+
+
+
+
+
+     <script>
+
+        function convertTime() {
+
+            let userInput = Number(document.getElementById("minutes").value);
+
+            let result = userInput/60;
+
+            document.getElementById("result").innerText = "hours" + result ;
+            
+        }
+
+       
+
+
+
+        let button = document.createElement("button");
+
+        button.innerText = "convert";
+
+        button.onclick = convertTime;
+
+
+        document.body.appendChild(button);
+
+
+        
+      
+       
+     </script>
+
+</body>
+</html>
